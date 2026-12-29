@@ -1,0 +1,7 @@
+# Remote Linux servers for monitoring
+# Format: username@hostname-or-ip
+# Replace these example entries with your lab servers.
+
+monitor@192.168.56.101
+monitor@192.168.56.102
+monitor@192.168.56.103
