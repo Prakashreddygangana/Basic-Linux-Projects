@@ -1,0 +1,33 @@
+# Log files
+*.log
+
+# Backup files
+*.tar.gz
+*.sha256
+backups/
+restored/
+
+# Generated reports
+health_report*
+security_audit_*.txt
+log_report_*.txt
+
+# Sensitive files
+.env
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Editor configurations
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
